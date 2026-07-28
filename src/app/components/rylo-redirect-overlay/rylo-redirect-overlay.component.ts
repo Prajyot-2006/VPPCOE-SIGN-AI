@@ -11,7 +11,7 @@ import {GoogleAnalyticsService} from '../../core/modules/google-analytics/google
 export class RyloRedirectOverlayComponent {
   private ga = inject(GoogleAnalyticsService);
 
-  readonly visible = !Capacitor.isNativePlatform();
+  readonly visible = false;
   readonly redirectUrl = 'https://rylo.com/sign/translate';
 
   async redirect(event: Event): Promise<void> {

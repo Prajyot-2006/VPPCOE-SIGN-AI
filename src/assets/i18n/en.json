@@ -7,8 +7,8 @@
     "shift": "Shift"
   },
   "translate": {
-    "logo": "Translate",
-    "title": "Sign Translate",
+    "logo": "VPPCOE Sign AI",
+    "title": "VPPCOE Sign AI",
     "language-selector": {
       "detected": "{{lang}} - Detected",
       "more": "More Languages",
@@ -60,7 +60,7 @@
     "about": {
       "title": "About Us",
       "hero": {
-        "title": "Translate between 40+ signed and spoken languages in real-time.",
+        "title": "Real-Time Sign Language Translation for Better Communication",
         "img": "Example of live translation between American Sign Language and English"
       },
       "direction": {
